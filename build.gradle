@@ -1,4 +1,5 @@
-plugins { id "com.android.application" }
-android { namespace "ir.personal.cashmanager"; compileSdk 35
- defaultConfig { applicationId "ir.personal.cashmanager"; minSdk 23; targetSdk 28; versionCode 1; versionName "1.0" }
+
+plugins {
+    id 'com.android.application' version '8.6.1' apply false
 }
+
